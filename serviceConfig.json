@@ -1,0 +1,16 @@
+[
+    {
+      "ecrId": "325440212115",
+      "ecrIdnp": "997898524594",
+      "envName": "jwr-prod",
+      "serviceRepo": "git@bitbucket.org:junglee_games/reward-outlay-config-tracking-service.git",
+      "name": "jg-jwr-reward-outlay-config"
+    },
+    {
+      "ecrId": "111111111111",
+      "ecrIdnp": "222222222222",
+      "envName": "jwr-dev",
+      "serviceRepo": "git@bitbucket.org:junglee_games/another-service.git",
+      "name": "jg-jwr-another-service"
+    }
+  ]
